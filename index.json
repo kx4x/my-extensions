@@ -2,10 +2,10 @@
   {
     "name": "Aniyomi: DattebayoBR",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.dattebayobr",
-    "apk": "aniyomi-pt.dattebayobr-v16.8.apk",
+    "apk": "aniyomi-pt.dattebayobr-v16.9.apk",
     "lang": "pt-BR",
-    "code": 8,
-    "version": "16.8",
+    "code": 9,
+    "version": "16.9",
     "nsfw": 0,
     "contentWarning": "SAFE",
     "sources": [
